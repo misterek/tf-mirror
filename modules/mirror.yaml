@@ -1,0 +1,15 @@
+# Community modules to mirror. Exact versions only, approved by a person: modules have no lock files, so this
+# list and the bucket's write-once records are the only protection consumers get.
+# The bucket comes from the MIRROR_BUCKET environment variable, so it stays out of the repo.
+prefix: ""   # optional key prefix inside the bucket; keep it quoted
+
+# A source without a hostname (terraform-aws-modules/vpc/aws) is mirrored from every registry here.
+# A source with one (registry.terraform.io/terraform-aws-modules/vpc/aws) only from that registry.
+registries:
+  - registry.terraform.io
+  - registry.opentofu.org
+
+# One line per module, with all its versions. A module's registry children need approving too: a version is
+# published only once it installs with everything it uses. If a module is listed twice, YAML silently keeps only
+# the last.
+modules: {}

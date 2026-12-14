@@ -1,0 +1,9 @@
+[project]
+name = "terraform-module-mirror"
+version = "0.1.0"
+description = "Mirror approved Terraform/OpenTofu registry modules into an S3 bucket served as a module registry"
+requires-python = ">=3.12"
+dependencies = ["boto3", "pyyaml"]
+
+[dependency-groups]
+dev = ["moto[s3]", "pytest"]

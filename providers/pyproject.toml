@@ -1,0 +1,9 @@
+[project]
+name = "terraform-provider-mirror"
+version = "0.1.0"
+description = "Mirror Terraform/OpenTofu providers into an S3 provider network mirror"
+requires-python = ">=3.12"
+dependencies = ["boto3", "pyyaml"]
+
+[dependency-groups]
+dev = ["moto[s3]", "pytest"]
